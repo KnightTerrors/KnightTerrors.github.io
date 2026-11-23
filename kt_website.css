@@ -54,7 +54,19 @@ main	{ display: block;
 		overflow: auto; }
 h2     { color: #300b3c; 
 		font-family: Georgia, "Times New Roman", serif; 
-		text-shadow: 1px 1px #CCCCCC; }
+		text-shadow: 1px 1px #cccccc; }
+h3		{ color: #0e2d0f; font-family: Georgia, "Times New Roman", serif; }
+#stories h3		{ color:#0b0849; margin-top: 3em; margin-bottom: 1em; }
+
+#warning { text-align: center; }
+#warningbanner{ background-color: #c00000;
+			color: #ffffff;
+			padding: 1em;
+			text-align: center; }
+#warningbanner h2, #warningbanner h3 {color: #ffffff; 
+			margin: 0.5em;
+			text-shadow: none; }	
+			
 section { margin-bottom: 2em; }
 table { border: 2px solid #0e2d0f;
 		border-collapse: collapse;
@@ -79,6 +91,44 @@ iframe { display: block;
 			max-width: 100%;
 			height: auto;
 			margin: 0 auto 1em; }
+#bookpreview { text-align: center; }
+#bookpreview p { margin-top: 0.5em; }
+#bookpreview a:hover { color: #0e2d0f;
+				text-decoration: underline; }
+#bookpreview #bookcover
+			{ width: 220px;
+			margin-bottom: 0; }
+			
+#signature { display: block;
+			width: 180px;
+			max-width: 100%;
+			height: auto;
+			margin-top: 0.5em; }
+
+#feedback { margin-top: 3em; }
+#feedbackForm { background-color:#f5fafc;
+				border: 1px solid #300b3c;
+				padding: 1.5em;
+				max-width: 500px; }
+#feedbackForm label { display: block;
+					  margin-top: 1em;
+					  margin-bottom: 0.5em;
+					  font-weight: bold; }
+#feedbackForm input, #feedbackForm select, #feedbackForm textarea 
+		{width: 100%;
+		padding: 0.5em;
+		border: 1px solid #300b3c;
+		font-family: Arial, Helvetica, sans-serif;
+		font-size: 1em; }	
+#feedbackForm input[type="submit"]
+		{ background-color: #0b0849;
+		color: #ffffff;
+		border: none;
+		padding: 0.75em;
+		margin-top: 1.5em;
+		cursor: pointer; }
+#feedbackForm input[type="submit"]:hover
+		{ background-color: #0e2d0f; }
 
 footer 	{ font-size: 75%;
 		font-style: italic;
@@ -105,6 +155,15 @@ footer 	{ font-size: 75%;
 			gap: 2em; }
 	#bookcover { margin: 0;
 				flex-shrink: 0; }
+	#feedbackForm { display: grid;
+					grid-template-columns: 9em minmax(0,1fr);
+					gap: 1em; }
+	#feedbackForm label { margin-top: 0; }
+	#feedbackForm input[type="submit"]
+				{ grid-column: 2;
+				margin-top: 0; }
+	#bookpreview { flex-shrink: 0; }
+
 }
 @media (min-width: 1024px) {
 	#wrapper { margin: auto;
@@ -113,5 +172,6 @@ footer 	{ font-size: 75%;
 				box-shadow: 3px 3px #b9dde4; }
 
 	main { padding: 30px; }
-	#bookcover { width:170px;}
+	#bookcover { width:170px;
+	#bookpreview #bookcover { width: 240px; }
 }
