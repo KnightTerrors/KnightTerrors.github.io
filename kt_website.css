@@ -1,10 +1,15 @@
 * { box-sizing: border-box; }
 
 body   { background-color: #fafdff;
+		 background-image: url("Hoa Hoalol.jpg");
+		 background-repeat: no-repeat;
+		 background-position: center bottom;
+		 background-size: cover;
+		 background-attachment: fixed;
          color: #300b3c;
 		 font-family: Arial, Helvetica, sans-serif;
 		margin: 0; }
-#wrapper { background-color: #fafdff; }		   
+#wrapper { background-color: rgba(250, 253, 255, 0.90); }		   
 header  { background-color: #b9dde4;
          color: #300b3c;
 		text-align: center; 
@@ -48,16 +53,20 @@ main a:visited { color: #300b3c;
 				text-decoration: none; }
 main a:hover { color: #0b0849;
 			text-decoration: underline; }
-main	{ display: block; 
-		background-color: #fafdff; 
+			
+
+main	{ display: block;
+		background-color: transparent; 
 		padding: 20px;
 		overflow: auto; }
+
+
 h2     { color: #300b3c; 
 		font-family: Georgia, "Times New Roman", serif; 
 		text-shadow: 1px 1px #cccccc; }
 h3		{ color: #0e2d0f; font-family: Georgia, "Times New Roman", serif; }
-#stories h3		{ color:#0b0849; margin-top: 3em; margin-bottom: 1em; }
-
+#stories h3	{ color: #0b0849; margin-top: 3em; margin-bottom: 1em; }
+#preview h3 { color: #0b0849; }
 #warning { text-align: center; }
 #warningbanner{ background-color: #c00000;
 			color: #ffffff;
@@ -66,6 +75,16 @@ h3		{ color: #0e2d0f; font-family: Georgia, "Times New Roman", serif; }
 #warningbanner h2, #warningbanner h3 {color: #ffffff; 
 			margin: 0.5em;
 			text-shadow: none; }	
+#pwarning { background-color: #c00000;
+			color: #ffffff;
+			padding: 0.5em 1em;
+			text-align: center;
+			margin-bottom: 2em; }
+#pwarning p{ margin: 0.4em; }
+#pwarning a:link, #pwarning a:visited 
+			{ color: #ffffff;
+			text-decoration: underline; }
+#pwarning a:hover { color: #b9dde4; }
 			
 section { margin-bottom: 2em; }
 table { border: 2px solid #0e2d0f;
@@ -85,6 +104,22 @@ iframe { display: block;
 		aspect-ratio: 16/9;
 		height: unset;
 		border: none; }
+		
+#photogallery { min-width: 0; }
+.gallery { display: flex;
+			gap: 10px;
+			overflow: hidden; }
+.gallery img { width: calc((100% - 20px)/3);
+				height: 315px;
+				object-fit: cover;
+				flex-shrink: 0;
+				opacity: .75;
+				transition: opacity 1s;
+				animation: scrolling 30s linear infinite; }
+.gallery img:hover { opacity: 1; }
+.gallery:hover img { animation-play-state: paused; }
+@keyframes scrolling { from { transform: translateX(0); }
+						to { transform: translateX(calc(-700% - 70px)); } }
 
 #bookcover { display:block;
 			width: 150px;
@@ -136,7 +171,26 @@ footer 	{ font-size: 75%;
 		font-family: Georgia, "Times New Roman", serif;
 		padding: 1em;
 		background-color: #b9dde4; }
-		
+
+.dropdown { position: relative; }
+nav .submenu { display: none;
+				position: absolute;
+				top: 100%;
+				left: 0;
+				width: 100%;
+				background-color: #fafdff;
+				padding: 0; 
+				margin: 0;
+				z-index: 10; }
+.dropdown:hover .submenu, .dropdown:focus-within .submenu { display: block; }
+nav .submenu li { margin: 0; }
+nav .submenu a { background-color: #b9dde4; 
+				color: #300b3c; }
+nav .submenu a:hover { background-color: #0e2d0f;
+					  color: #fafdff; }
+
+
+
 @media (min-width: 600px) {
 	header { display: flex;
 			align-items: center;
@@ -172,6 +226,12 @@ footer 	{ font-size: 75%;
 				box-shadow: 3px 3px #b9dde4; }
 
 	main { padding: 30px; }
-	#bookcover { width:170px;
+	#bookcover { width:170px; }
 	#bookpreview #bookcover { width: 240px; }
+	#comingsoon { display: flex;
+					gap: 2em;
+					align-items: flex-start; }
+	#video { flex: 1;
+			min-width: 0; }
+	#photogallery { flex: 1; }
 }

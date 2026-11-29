@@ -4,6 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="origin">
 <title>Knight Terror :: Who Am I?</title>
 <link rel="stylesheet" href="kt_website.css">
 </head>
@@ -25,7 +26,11 @@
 <nav>
 	<ul>
     <li><a href="index.html">Home</a></li>
-	<li><a href="book.html">It Could be Worse</a></li>
+	<li class="dropdown">
+		<a href="book.html">It Could be Worse</a>
+		<ul class="submenu">
+			<li><a href="preview.html">Read a Sneak Peek</a></li>
+		</ul> </li>
 	<li><a href="warnings.html">Content Warnings</a></li>
     <li><a href="author.html">Who Am I?</a></li>
 	</ul>
@@ -49,11 +54,13 @@
 	
 	<p>Fields marked with * are required.</p>
 	
-<form id="feedbackForm">
+<form id="feedbackForm"
+		method="POST"
+		action="https://formspree.io/f/mbgopdko">
 	<label for="myName">Name: *</label>
-	<input type="text" id="myName" name="myName" required>
+	<input type="text" id="myName" name="name" required>
 	<label for="myEmail">Email Address: *</label>
-	<input type="email" id="myEmail" name="myEmail" required>
+	<input type="email" id="myEmail" name="_replyto" required>
 	<label for="myAge">Age Range:</label>
 	<select id="myAge" name="myAge">
 		<option value="">Select an age range</option>
