@@ -10,7 +10,7 @@ body   { background-color: #fafdff;
 		 font-family: Arial, Helvetica, sans-serif;
 		margin: 0; }
 #wrapper { background-color: rgba(250, 253, 255, 0.90); }		   
-header  { background-color: #b9dde4;
+header  { background-color: #b0b7c0;
          color: #300b3c;
 		text-align: center; 
 		padding: .5em; }
@@ -92,8 +92,8 @@ table { border: 2px solid #0e2d0f;
 		width: 100%; }
 td, th { padding: 0.5em;
 		 border: 2px solid #0e2d0f; }
-th { background-color: #b9dde4;
-	 color: #300b3c; }
+th { background-color: #151b80;
+	 color: #ffffff; }
 td { text-align: center; }
 .text { text-align: left; }
 tr:nth-of-type(odd) { background-color: #f5fafc; }
@@ -175,7 +175,7 @@ footer 	{ font-size: 75%;
 		text-align: center;
 		font-family: Georgia, "Times New Roman", serif;
 		padding: 1em;
-		background-color: #b9dde4; }
+		background-color: #b0b7c0; }
 
 .dropdown { position: relative; }
 nav .submenu { display: none;
@@ -189,8 +189,8 @@ nav .submenu { display: none;
 				z-index: 10; }
 .dropdown:hover .submenu, .dropdown:focus-within .submenu { display: block; }
 nav .submenu li { margin: 0; }
-nav .submenu a { background-color: #b9dde4; 
-				color: #300b3c; }
+nav .submenu a { background-color: #0b0849; 
+				color: #ffffff; }
 nav .submenu a:hover { background-color: #0e2d0f;
 					  color: #fafdff; }
 
@@ -230,7 +230,7 @@ nav .submenu a:hover { background-color: #0e2d0f;
 	#wrapper { margin: auto;
 				width: 80%;
 				border: 1px solid #300b3c;
-				box-shadow: 3px 3px #b9dde4; }
+				box-shadow: 3px 3px #d9d9d9; }
 
 	main { padding: 30px; }
 	#bookcover { width:170px; }
