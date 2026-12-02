@@ -98,12 +98,10 @@ td { text-align: center; }
 .text { text-align: left; }
 tr:nth-of-type(odd) { background-color: #f5fafc; }
 
-iframe { display: block;
+video { display: block;
 		width: 100%;
 		max-width: 560px;
-		aspect-ratio: 16/9;
-		height: unset;
-		border: none; }
+		height: auto; }
 		
 #photogallery { min-width: 0; }
 .gallery { display: flex;
@@ -115,7 +113,7 @@ iframe { display: block;
 				flex-shrink: 0;
 				opacity: .75;
 				transition: opacity 1s;
-				animation: scrolling 30s linear infinite; }
+				animation: scrolling 60s linear infinite; }
 .gallery img:hover { opacity: 1; }
 .gallery:hover img { animation-play-state: paused; }
 @keyframes scrolling { from { transform: translateX(0); }
@@ -140,7 +138,14 @@ iframe { display: block;
 			height: auto;
 			margin-top: 0.5em; }
 
-#feedback { margin-top: 3em; }
+#authorphoto { display: block;
+				width: 200px;
+				max-width: 100%;
+				height:auto;
+				margin: 0 auto 1em; }
+
+#feedback { margin-top: 3em;
+			clear: both; }
 #feedbackForm { background-color:#f5fafc;
 				border: 1px solid #300b3c;
 				padding: 1.5em;
@@ -217,6 +222,8 @@ nav .submenu a:hover { background-color: #0e2d0f;
 				{ grid-column: 2;
 				margin-top: 0; }
 	#bookpreview { flex-shrink: 0; }
+	#authorphoto { float: left;
+					margin: 0 2em 1em 0; }
 
 }
 @media (min-width: 1024px) {
